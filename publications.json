@@ -8,7 +8,7 @@
       "selected": 1,
       "award": "",
       "topic": "Preprint",
-      "links": { "pdf": "https://arxiv.org/abs/2611.32812" }
+      "links": { "pdf": "https://arxiv.org/abs/2611.32812v1" }
     }, {
       "title": "Near-Minimax Sample Complexity for Multi-Objective Reinforcement Learning under Generative Models",
       "authors": ["Yue Wang"],
@@ -17,14 +17,24 @@
       "award": "",
       "topic": "Preprint",
       "links": { "pdf": "https://arxiv.org/abs/2611.05562" }
-    }, {
-      "title": "Vector Bellman Theory for Multichain Robust Average-Reward Markov Decision Processes",
-      "authors": ["Yue Wang", "George Atia"],
-       "venue": "Preprint, 2026",
+    }, 
+    {
+      "title": "Span-Based Analysis of Distributionally Robust Average-Reward Markov Games",
+      "authors": ["Ximing Sun", "Yue Wang"],
+       "venue": "International Conference on Learning Representations (ICLR), 2027",
       "selected": 1,
       "award": "",
-      "topic": "Preprint",
-      "links": { "pdf": "https://arxiv.org/abs/2609.28792" }
+      "topic": "Conference",
+      "links": { "pdf": "https://openreview.net/forum?id=ZsGi3Zx9Xn" }
+    },
+    {
+      "title": "Vector Bellman Theory for Multichain Robust Average-Reward Markov Decision Processes",
+      "authors": ["Yue Wang", "George Atia"],
+       "venue": "International Conference on Learning Representations (ICLR), 2027",
+      "selected": 1,
+      "award": "",
+      "topic": "Conference",
+      "links": { "pdf": "https://openreview.net/forum?id=wtioNroBNW" }
     },{
       "title": "Robust Nash Alignment under Preference Uncertainty",
       "authors": ["Shihab Ahmed", "Debamita Ghosh", "David Tang", "Yudan Wang", "Alvaro Velasquez", "Yue Wang"],
