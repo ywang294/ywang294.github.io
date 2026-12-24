@@ -6,6 +6,7 @@
       "authors": ["Yue Wang"],
        "venue": "Preprint, 2026",
       "selected": 1,
+      "featured": 2,
       "award": "",
       "topic": "Preprint",
       "links": { "pdf": "https://arxiv.org/abs/2611.32812v1" }
@@ -14,6 +15,7 @@
       "authors": ["Yue Wang"],
        "venue": "Preprint, 2026",
       "selected": 1,
+      "featured": 3,
       "award": "",
       "topic": "Preprint",
       "links": { "pdf": "https://arxiv.org/abs/2611.05562" }
@@ -32,14 +34,16 @@
       "authors": ["Yue Wang", "George Atia"],
        "venue": "International Conference on Learning Representations (ICLR), 2027",
       "selected": 1,
+      "featured": 1,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://openreview.net/forum?id=wtioNroBNW" }
+      "links": {"pdf": "https://openreview.net/forum?id=wtioNroBNW", "arxiv": "https://arxiv.org/abs/2609.28792v2"}
     },{
       "title": "Robust Nash Alignment under Preference Uncertainty",
       "authors": ["Shihab Ahmed", "Debamita Ghosh", "David Tang", "Yudan Wang", "Alvaro Velasquez", "Yue Wang"],
        "venue": "Conference on Neural Information Processing Systems (NeurIPS), 2026",
       "selected": 1,
+      "featured": 4,
       "award": "",
       "topic": "Conference",
       "links": { "pdf": "https://arxiv.org/abs/2610.00715" }
@@ -68,7 +72,7 @@
       "selected": 1,
       "award": "oral",
       "topic": "Conference",
-      "links": { "pdf": "" }
+      "links": {"doi": "https://doi.org/10.1109/MLSP68619.2026.11772584"}
     },
     {
       "title": "Stationary Robust Mean-Field Games under Model Mismatches",
@@ -93,6 +97,7 @@
       "authors": ["Ningkang Chang", "Chenyu Xu", "Ziying Jia", "Yue Wang", "Sihong He"],
       "venue": "Conference on Uncertainty in Artificial Intelligence (UAI), 2026",
       "selected": 1,
+      "featured": 5,
       "award": "",
       "topic": "Conference",
       "links": { "pdf": "https://proceedings.mlr.press/v337/chang26a.html" }
@@ -102,6 +107,7 @@
       "authors": ["Debamita Ghosh", "George K. Atia", "Yue Wang"],
       "venue": "International Conference on Machine Learning (ICML), 2026",
       "selected": 1,
+      "featured": 6,
       "award": "",
       "topic": "Conference",
       "links": { "pdf": "https://arxiv.org/abs/2512.18957" }
@@ -131,13 +137,14 @@
       "selected": 1,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "#"  }
+      "links": {"paper": "https://proceedings.mlr.press/v306/wang26hc.html"}
     },
     {
       "title": "Sample-Efficient Distributionally Robust Multi-Agent Reinforcement Learning via Online Interactions",
       "authors": ["Zain Ulabedeen Farhat*", "Debamita Ghosh*", "George K. Atia", "Yue Wang"],
       "venue": "International Conference on Learning Representations (ICLR), 2026",
       "selected": 1,
+      "featured": 7,
       "award": "",
       "topic": "Conference",
       "links": { "pdf": "https://openreview.net/forum?id=hIBMCDOwMI" }
@@ -229,7 +236,8 @@
       "authors": ["Y. Wang", "A. Velasquez", "G. Atia", "A. Prater-Bennette", "S. Zou"],
       "venue": "AAAI Conference on Artificial Intelligence (AAAI), 2023",
       "selected": 1,
-      "award": "Distinguished Award",
+      "featured": 8,
+      "award": "Distinguished Paper Award",
       "topic": "Conference",
       "links": { "pdf": "https://arxiv.org/pdf/2301.00858.pdf" }
     },
@@ -267,7 +275,7 @@
       "selected": 1,
       "award": "",
       "topic": "Journal",
-      "links": { "pdf": "#" }
+      "links": {"doi": "https://doi.org/10.1613/jair.1.15451"}
     },
     {
       "title": "RLAF: Reinforcement Learning from Automaton Feedback",

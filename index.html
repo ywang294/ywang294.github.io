@@ -3,17 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yue Wang - Home</title>
+    <title>Yue Wang | Assistant Professor, UCF</title>
+    <meta name="description" content="Yue Wang, Assistant Professor at the University of Central Florida. Research on reliable decision-making under uncertainty, reinforcement learning, multi-agent systems, and AI alignment.">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Merriweather:wght@400;700&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
-    <link rel="stylesheet" href="styles.css?v=1.2">
+    <link rel="stylesheet" href="styles.css?v=1.3">
 </head>
 <body class="bg-light">
 
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
         <div class="nav-container">
             <ul class="nav-links">
-                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
                 <li><a href="publications.html">Publications</a></li>
                 <li><a href="group.html">Group</a></li>
             </ul>
@@ -33,103 +34,83 @@
                 
                 <div class="sidebar-links">
                     <a href="mailto:yue.wang@ucf.edu" class="email-link">
-                        <i class="fas fa-envelope"></i> Email
+                        <i class="fas fa-envelope" aria-hidden="true"></i> Email
                     </a>
                     <div class="social-icons">
-                        <a href="https://scholar.google.com/citations?user=ndMi_z8AAAAJ"><i class="fas fa-graduation-cap"></i> Google Scholar 
+                        <a href="https://scholar.google.com/citations?user=ndMi_z8AAAAJ"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar 
                     </a>
                     </div>
                 </div>
             </div>
         </aside>
 
-        <div class="content-area">
+        <main class="content-area">
             
             <section class="card">
                 <h2>About Me</h2>
-                <p>I am an Assistant Professor in the <a href="https://www.ece.ucf.edu/" target="_blank">Department of Electrical and Computer Engineering</a> (jointly appointed with the Computer Science Department) at the University of Central Florida (UCF). I am also affiliated with the <a href="https://ai.ucf.edu/" target="_blank">Artificial Intelligence Institute</a>.</p>
-                <p>I received my Ph.D. in Electrical Engineering from The State University of New York at Buffalo in 2023, under the advisement of <a href="https://sites.google.com/view/szou/home" target="_blank">Prof. Shaofeng Zou</a>, and my B.S. in Mathematics from Nanjing University in 2019.</p>
+                <p class="research-lead">My research focuses on the theoretical foundations of reliable learning and decision-making under uncertainty, with applications to reinforcement learning, multi-agent systems, and AI alignment.</p>
+                <p>I am an Assistant Professor in the <a href="https://www.ece.ucf.edu/" target="_blank" rel="noopener noreferrer">Department of Electrical and Computer Engineering</a> (jointly appointed with the Computer Science Department) at the University of Central Florida (UCF). I am also affiliated with the <a href="https://ai.ucf.edu/" target="_blank" rel="noopener noreferrer">Artificial Intelligence Institute</a>.</p>
+                <p>I received my Ph.D. in Electrical Engineering from The State University of New York at Buffalo in 2023, under the advisement of <a href="https://sites.google.com/view/szou/home" target="_blank" rel="noopener noreferrer">Prof. Shaofeng Zou</a>, and my B.S. in Mathematics from Nanjing University in 2019.</p>
+                <p class="recognition">Our research has received support from NSF, DARPA, and Amazon. Selected recognition includes the <a href="https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/" target="_blank" rel="noopener noreferrer">AAAI 2023 Distinguished Paper Award</a> and an <a href="https://www.amazon.science/research-awards/latest-news/34-amazon-research-awards-build-on-trainium-recipients-announced" target="_blank" rel="noopener noreferrer">Amazon Research Award</a>.</p>
             </section>
 
             <section class="card">
                 <h2>Research Interests</h2>
-                <ul class="interest-list">
-                    <li>Reinforcement learning and stochastic control</li>
-                    <li>Game theory and multi-agent systems</li>
-                    <li>Alignment and large language models</li>
-                    <li>Optimization</li>
-                    <li>Robotics</li>
+                <ul class="interest-list research-directions">
+                    <li><strong>Robust reinforcement learning and stochastic control.</strong> Learning and planning under model uncertainty, including long-term and constrained decision-making.</li>
+                    <li><strong>Multi-agent learning and game theory.</strong> Equilibrium learning, statistical efficiency, and robustness in Markov games.</li>
+                    <li><strong>Multi-objective learning and optimization.</strong> Learning with multiple, uncertain, or changing objectives.</li>
+                    <li><strong>AI alignment and robotics.</strong> Reliable preference learning, large language models, and decision-making in autonomous systems.</li>
                 </ul>
-                <p>Our research is/was supported by NSF, DARPA, and Amazon. Sincerely appreciated! </p>
             </section>
 
-            <section class="card alert-card">
+            <section class="card" id="selected-publications">
+                <div class="section-heading">
+                    <h2>Selected Publications</h2>
+                    <a class="section-link" href="publications.html">All publications &rarr;</a>
+                </div>
+                <div id="featured-container" class="category-container" aria-busy="false"></div>
+                <p id="featured-status" class="publication-status" role="status">
+                    <a href="publications.html">Browse all publications</a> or visit <a href="https://scholar.google.com/citations?user=ndMi_z8AAAAJ">Google Scholar</a>.
+                </p>
+            </section>
+
+            <section class="card alert-card" id="prospective-students">
                 <h2>Prospective Students</h2>
-                <p>Subject to funding availability, I may be looking for highly motivated Ph.D. students with strong backgrounds in mathematics, statistics, computer science, or electrical engineering. If you have a solid foundation in mathematics and are interested in working with me, please send me an email with your CV and transcripts.</p>
-                <p class="note">Please refrain from sending follow-up or reminder emails. If you don't hear back from me within a week, it likely means we are not a good match (sorry about this!).</p>
-                <p class="note">UCF students are encouraged to contact me for research opportunities/thesis.</p>
-                <p class="warning"><strong>Note:</strong> Students whom I never met before, please DO NOT cold email me about grader/TA jobs. I will not reply. Please contact the department directly.</p>
+                <p>Subject to funding availability, I may recruit Ph.D. students with strong backgrounds in mathematics, statistics, computer science, or electrical engineering. If you are interested in working with me, please email me your CV and transcripts.</p>
+                <p class="note">Please refrain from sending follow-up or reminder emails. If you don't hear back from me within a week, it likely means we are not a good match.</p>
+                <p class="note">UCF students are welcome to contact me about research and thesis opportunities.</p>
+                <p class="warning"><strong>TA and grader positions:</strong> If we have not met before, please contact the department directly rather than emailing me about these positions. I do not respond to such inquiries.</p>
             </section>
 
-            <section class="card">
+            <section class="card" id="news">
     <h2>News</h2>
     
     <ul class="news-list" id="auto-news-list">
-        <li><span>2026.12</span><span>Two papers are accepted by AAMAS 27 Findings. Congratulations to Zixin on his first paper, and congratulations to Sooraj (former lab-intern)!</span></li>
-        <li><span>2026.12</span><span>Two papers on robust average reward MDPs/games are accepted by ICLR 27. Congratulations to Ximing on her first top-venue paper!</span></li>
-        <li><span>2026.09</span><span>Our paper on alignment is accepted by NeurIPS. Congratulations to Shihab, Debamita and David (REU student and HUT student)!</span></li>
-        <li><span>2026.08</span><span>Our NSF proposal on long-term decision-making is awarded! Sincerely appreciated, NSF!!!</span></li>
-        <li><span>2026.08</span><span>Ximing's first paper, 'Fully Decentralized Cooperative Multi-Agent Reinforcement Learning Under Model Uncertainty', is accepted by IEEE MLSP and selected for Oral presentation! Congratulations to Ximing!</span></li>
-        <li><span>2026.07</span><span>I received the very first NSF funding on our large-scale learning project! Thank you NSF! And greatly thanks to our collaborator Dr. He from UTA!</span></li>
-        <li><span>2026.06</span><span>Three papers (on large-scale/constained robust MARL) are accepted by UAI 2026!</span></li>
-        <li><span>2026.05</span><span>Four papers are accepted by ICML 2026! Congratulations to Debamita and Zach!</span></li>
-        <li><span>2026.04</span><span>I received <a href="https://www.amazon.science/research-awards/latest-news/34-amazon-research-awards-build-on-trainium-recipients-announced" target="_blank" rel="noopener noreferrer">an Amazon Research Award (Fall 2025)</a> under the program of 'Build on Trainium: Responsible AI'!</span></li>
-        <li><span>2026.01</span><span>Zain and Debamita's paper is accepted by ICLR 2026; Another two papers are accepted by ICASSP and AISTATS. Congratulations to the students and collaborators!</span></li>
-        <li><span>2026.01</span><span>Two papers are accepted by AAAI 2026 (accepted rate 17.6%, and one is selected as Oral). Congratulations to Shihab and Debamita, and thanks to our collaborators!</span></li>
-        <li><span>2026.01</span><span>Our first paper on LLM fine-tuning is accepted by AAMAS 2026 as an Extended Abstract.</span></li>
+        <li><time class="date" datetime="2026-12">2026.12</time><span>Two papers were accepted to AAMAS 2027 (Findings). Congratulations to Zixin on his first paper and to Sooraj, a former lab intern!</span></li>
+        <li><time class="date" datetime="2026-12">2026.12</time><span>Two papers on robust average-reward MDPs and Markov games were accepted to ICLR 2027. Congratulations to Ximing on her first top-venue paper!</span></li>
+        <li><time class="date" datetime="2026-09">2026.09</time><span>Our paper on alignment was accepted to NeurIPS 2026. Congratulations to Shihab, Debamita, and David (REU student and HUT student)!</span></li>
+        <li><time class="date" datetime="2026-08">2026.08</time><span>Our NSF proposal on long-term decision-making was funded. Thank you, NSF!</span></li>
+        <li><time class="date" datetime="2026-08">2026.08</time><span>Ximing's first paper, 'Fully Decentralized Cooperative Multi-Agent Reinforcement Learning Under Model Uncertainty', was accepted to IEEE MLSP 2026 and selected for an oral presentation! Congratulations to Ximing!</span></li>
+        <li><time class="date" datetime="2026-07">2026.07</time><span>I received my first NSF award for our large-scale learning project. Thank you to NSF and our collaborator Dr. He from UTA!</span></li>
+        <li><time class="date" datetime="2026-06">2026.06</time><span>Three papers on large-scale and constrained robust MARL were accepted to UAI 2026!</span></li>
+        <li><time class="date" datetime="2026-05">2026.05</time><span>Four papers were accepted to ICML 2026! Congratulations to Debamita and Zach!</span></li>
+        <li><time class="date" datetime="2026-04">2026.04</time><span>I received <a href="https://www.amazon.science/research-awards/latest-news/34-amazon-research-awards-build-on-trainium-recipients-announced" target="_blank" rel="noopener noreferrer">an Amazon Research Award (Fall 2025)</a> through the Build on Trainium: Responsible AI program!</span></li>
+        <li><time class="date" datetime="2026-01">2026.01</time><span>Zain and Debamita's paper was accepted to ICLR 2026; two other papers were accepted to ICASSP and AISTATS. Congratulations to the students and collaborators!</span></li>
+        <li><time class="date" datetime="2026-01">2026.01</time><span>Two papers were accepted to AAAI 2026 (17.6% acceptance rate), one of which was selected for an oral presentation. Congratulations to Shihab and Debamita, and thanks to our collaborators!</span></li>
+        <li><time class="date" datetime="2026-01">2026.01</time><span>Our first paper on LLM fine-tuning was accepted to AAMAS 2026 as an extended abstract.</span></li>
         </ul>
 </section>
 
-<script>
-document.addEventListener("DOMContentLoaded", function() {
-    const list = document.getElementById('auto-news-list');
-    if (!list) return; // 如果找不到列表就退出
-    
-    const items = Array.from(list.children);
-    const MAX_VISIBLE = 5; // 这里设置你要展示的条数
-    
-    if (items.length > MAX_VISIBLE) {
-        // 自动创建折叠框和按钮
-        const details = document.createElement('details');
-        const summary = document.createElement('summary');
-        summary.textContent = 'Show more news...';
-        // 保持之前好看的 GitHub 蓝字样式
-        summary.style.cssText = 'cursor: pointer; color: #0969da; font-weight: bold; margin-top: 10px; list-style-position: inside;';
-        details.appendChild(summary);
-        
-        // 创建用来装旧新闻的新 ul
-        const hiddenUl = document.createElement('ul');
-        hiddenUl.className = 'news-list'; // 继承你原本的样式
-        hiddenUl.style.marginTop = '10px';
-        
-        // 核心魔法：把第 6 条及以后的 li 自动挪到折叠框里
-        items.slice(MAX_VISIBLE).forEach(item => {
-            hiddenUl.appendChild(item);
-        });
-        
-        details.appendChild(hiddenUl);
-        // 把做好的折叠框插到原来的列表下面
-        list.parentNode.insertBefore(details, list.nextSibling);
-    }
-});
-</script>
 
-        </div>
+
+        </main>
     </div>
 
     <footer>
         <p>&copy; 2026 Yue Wang</p>
     </footer>
 
+    <script src="scripts.js?v=1.3" defer></script>
 </body>
 </html>
