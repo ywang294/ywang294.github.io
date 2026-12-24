@@ -171,14 +171,14 @@
     const list = document.getElementById("auto-news-list");
     if (!list) return;
     const items = Array.from(list.children);
-    if (items.length <= 5) return;
+    if (items.length <= 3) return;
     const details = document.createElement("details");
     details.className = "news-details";
     const summary = document.createElement("summary");
-    summary.textContent = "Show more news";
+    summary.textContent = "Show " + (items.length - 3) + " more news items";
     const hiddenList = document.createElement("ul");
     hiddenList.className = "news-list";
-    for (const item of items.slice(5)) hiddenList.append(item);
+    for (const item of items.slice(3)) hiddenList.append(item);
     details.append(summary, hiddenList);
     list.after(details);
   }

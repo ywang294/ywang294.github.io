@@ -229,3 +229,19 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     .filter-search, .filter-clear { grid-column: auto; }
     .filter-clear { width: 100%; }
 }
+
+/* Group directory: individual member records, using the same site palette. */
+.group-section + .group-section { margin-top: 26px; }
+.group-type-title { color: var(--primary-color); font-size: 1.05rem; margin: 0 0 12px; }
+.group-note { margin: -4px 0 12px; color: var(--text-muted); font-size: 0.9rem; }
+.member-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.member-card { padding: 14px 16px; border: 1px solid #e4ebea; border-radius: 8px; min-width: 0; }
+.member-name { margin: 0 0 4px; font-size: 1rem; line-height: 1.4; font-weight: 600; }
+.member-card p { margin: 4px 0; }
+.member-meta, .member-note { color: var(--text-muted); font-size: 0.86rem; }
+.member-research { font-size: 0.9rem; }
+.member-links { margin-top: 7px; font-size: 0.86rem; line-height: 1.6; }
+.member-links a { font-weight: 600; }
+@media (max-width: 600px) {
+    .member-grid { grid-template-columns: minmax(0, 1fr); }
+}

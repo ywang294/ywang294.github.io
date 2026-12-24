@@ -3,19 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yue Wang - Group</title>
+    <title>Group | Yue Wang, UCF</title>
+    <meta name="description" content="Members of Yue Wang’s research group at the University of Central Florida.">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Merriweather:wght@400;700&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=1.4">
 </head>
 <body class="bg-light">
 
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
         <div class="nav-container">
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="publications.html">Publications</a></li>
-                <li><a href="group.html" class="active">Group</a></li>
+                <li><a href="group.html" class="active" aria-current="page">Group</a></li>
             </ul>
         </div>
     </nav>
@@ -30,73 +31,123 @@
                 
                 <div class="sidebar-links">
                     <a href="mailto:yue.wang@ucf.edu" class="email-link">
-                        <i class="fas fa-envelope"></i> yue.wang@ucf.edu
+                        <i class="fas fa-envelope" aria-hidden="true"></i> yue.wang@ucf.edu
                     </a>
                     <div class="social-icons">
-                        <a href="https://scholar.google.com/citations?user=ndMi_z8AAAAJ" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+                        <a href="https://scholar.google.com/citations?user=ndMi_z8AAAAJ" 
+                           target="_blank" 
+                           rel="noopener noreferrer" 
+                           title="Google Scholar"
+                           aria-label="Google Scholar Profile">
+                            <i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar
+                        </a>
                     </div>
                 </div>
             </div>
         </aside>
 
-        <div class="content-area">
+        <main class="content-area">
             
             <section class="card">
                 <h2>Our Group</h2>
-                
                 <div class="group-section">
-                    <h3 class="group-type-title"><i class="fas fa-user-tie"></i> Postdocs</h3>
-                    <ul class="member-list">
-                        <li>
-                            <strong>Chi Zhang</strong>, 
-                            <strong><a href="https://scholar.google.com/citations?user=lnEnqvkAAAAJ&hl=en">Debamita Ghosh</a></strong> 
-                            <span class="member-note">(Co-advised with George Atia)</span>
+                    <h3 class="group-type-title">Postdocs</h3>
+                    <p class="group-note">Co-advised with George Atia.</p>
+                    <ul class="member-grid">
+                        <li class="member-card">
+                            <h4 class="member-name">Chi Zhang</h4>
+                            <p class="member-meta">Postdoctoral researcher</p>
+                            <p class="member-research">Robust reinforcement learning and zero-shot transfer.</p>
+                            <div class="member-links"><a href="https://proceedings.mlr.press/v267/zhang25ag.html" aria-label="Selected work for Chi Zhang">Selected work</a></div>
+                        </li>
+                        <li class="member-card">
+                            <h4 class="member-name">Debamita Ghosh</h4>
+                            <p class="member-meta">Postdoctoral researcher</p>
+                            <p class="member-research">Online robust reinforcement learning and function approximation.</p>
+                            <div class="member-links"><a href="https://scholar.google.com/citations?user=lnEnqvkAAAAJ&amp;hl=en" aria-label="Google Scholar for Debamita Ghosh">Google Scholar</a> · <a href="https://proceedings.mlr.press/v306/ghosh26a.html" aria-label="Selected work for Debamita Ghosh">Selected work</a></div>
                         </li>
                     </ul>
                 </div>
 
                 <div class="group-section">
-                    <h3 class="group-type-title"><i class="fas fa-user-graduate"></i> Ph.D. Students</h3>
-                    <ul class="member-list">
-                        <li><strong><a href="https://scholar.google.com/citations?user=rnjZ5TsAAAAJ">Shihab Ahmed</a></strong> <span class="member-year">2023-Present</span></li>
-                        <li><strong><a href="https://scholar.google.com/citations?user=D2qVJCsAAAAJ">Zain Ulabedeen Farhat</a></strong> <span class="member-year">2024-Present</span></li>
-                        <li><strong><a href="https://scholar.google.com/citations?user=ZyR7ZvEAAAAJ">Zachary Andrew Roch</a></strong> <span class="member-year">2024-Present</span></li>
-                        <li><strong>Zixin Lin</strong> <span class="member-year">2026-Present</span></li>
-                        <li><strong>Ximing Sun</strong> <span class="member-year">2026-Present</span></li>
+                    <h3 class="group-type-title">Ph.D. Students</h3>
+                    <ul class="member-grid">
+                        <li class="member-card">
+                            <h4 class="member-name">Shihab Ahmed</h4>
+                            <p class="member-meta">Ph.D. student · 2023–Present</p>
+                            <p class="member-research">Robust preference learning and AI alignment.</p>
+                            <div class="member-links"><a href="https://scholar.google.com/citations?user=rnjZ5TsAAAAJ" aria-label="Google Scholar for Shihab Ahmed">Google Scholar</a> · <a href="https://arxiv.org/abs/2610.00715" aria-label="Selected work for Shihab Ahmed">Selected work</a></div>
+                        </li>
+                        <li class="member-card">
+                            <h4 class="member-name">Zain Ulabedeen Farhat</h4>
+                            <p class="member-meta">Ph.D. student · 2024–Present</p>
+                            <p class="member-research">Online distributionally robust multi-agent reinforcement learning.</p>
+                            <div class="member-links"><a href="https://scholar.google.com/citations?user=D2qVJCsAAAAJ" aria-label="Google Scholar for Zain Ulabedeen Farhat">Google Scholar</a> · <a href="https://arxiv.org/abs/2508.02948" aria-label="Selected work for Zain Ulabedeen Farhat">Selected work</a></div>
+                        </li>
+                        <li class="member-card">
+                            <h4 class="member-name">Zachary Andrew Roch</h4>
+                            <p class="member-meta">Ph.D. student · 2024–Present</p>
+                            <p class="member-research">Robust average-reward reinforcement learning and Markov games.</p>
+                            <div class="member-links"><a href="https://scholar.google.com/citations?user=ZyR7ZvEAAAAJ" aria-label="Google Scholar for Zachary Andrew Roch">Google Scholar</a> · <a href="https://zachtherock.github.io/index.html" aria-label="Homepage for Zachary Andrew Roch">Homepage</a></div>
+                        </li>
+                        <li class="member-card">
+                            <h4 class="member-name">Zixin Lin</h4>
+                            <p class="member-meta">Ph.D. student · 2026–Present</p>
+                            <p class="member-research">Multi-objective Markov games and preference-free learning.</p>
+                            <div class="member-links"><a href="https://arxiv.org/abs/2509.23026" aria-label="Selected work for Zixin Lin">Selected work</a></div>
+                        </li>
+                        <li class="member-card">
+                            <h4 class="member-name">Ximing Sun</h4>
+                            <p class="member-meta">Ph.D. student · 2026–Present</p>
+                            <p class="member-research">Robust multi-agent learning and Markov games.</p>
+                            <div class="member-links"><a href="https://arxiv.org/abs/2608.06520" aria-label="Selected work for Ximing Sun">Selected work</a></div>
+                        </li>
                     </ul>
                 </div>
 
                 <div class="group-section">
-                    <h3 class="group-type-title"><i class="fas fa-user-edit"></i> Undergraduate Students</h3>
-                    <ul class="member-list">
-                        <li><strong>David Tang</strong> <span class="member-note">(Honors Thesis)</span> <span class="member-year">2025-Present</span></li>
-                        <li><strong>Marco M. Plasencia</strong> <span class="member-note">(Honors Thesis)</span> <span class="member-year">2024</span></li>
+                    <h3 class="group-type-title">Undergraduate Students</h3>
+                    <ul class="member-grid">
+                        <li class="member-card">
+                            <h4 class="member-name">David Tang</h4>
+                            <p class="member-meta">Honors Thesis · 2025–Present</p>
+                            <p class="member-research">Multi-objective reinforcement learning and robust Nash learning.</p>
+                            <div class="member-links"><a href="https://www.crcv.ucf.edu/nsf-projects/reu/reu-2026/" aria-label="REU project for David Tang">REU project</a></div>
+                        </li>
                     </ul>
                 </div>
-        
-            
-            </section>
-            <!-- Your existing "Our Group" section ends here -->
+
+                <div class="group-section">
+                    <h3 class="group-type-title">Former Students and Interns</h3>
+                    <ul class="member-grid">
+                        <li class="member-card">
+                            <h4 class="member-name">Marco M. Plasencia</h4>
+                            <p class="member-meta">Honors Thesis · 2024 (completed)</p>
+                            <p class="member-research">Reinforcement learning from human feedback and ethical AI.</p>
+                            <div class="member-links"><a href="https://stars.library.ucf.edu/hut2024/212/" aria-label="Thesis for Marco M. Plasencia">Thesis</a></div>
+                        </li>
+                        <li class="member-card">
+                            <h4 class="member-name">Sooraj Sathish</h4>
+                            <p class="member-meta">Former lab intern</p>
+                            <p class="member-research">Policy gradient methods for competitive Markov games under model uncertainty.</p>
+                        </li>
+                    </ul>
+                </div>
             </section>
 
-            <!-- NEW SECTION: Social Gatherings -->
-            <section class="card" style="margin-top: 30px;">
-                <h2><i class="fas fa-camera"></i> Social Gatherings and Miscellaneous</h2>
+            <section class="card">
+                <h2>Social Gatherings and Miscellaneous</h2>
                 
                 <div class="gallery-grid">
                     
                     <figure class="gallery-item">
-                        <!-- Referencing the specific image file verbatim -->
                         <img src="images/group_0822.jpg" alt="Lab group gathering">
-                        <figcaption>Group Retreat Dinner for 26 Fall, at Sushi Yama, Orlando</figcaption>
+                        <figcaption>Group retreat dinner, Fall 2026, at Sushi Yama, Orlando</figcaption>
                     </figure>
-
-                    <!-- Add more <figure> blocks here as needed -->
-
                 </div>
             </section>
 
-        </div>
+        </main>
     </div>
 
     <footer>
