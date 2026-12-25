@@ -6,7 +6,7 @@
       "authors": ["Yue Wang"],
        "venue": "Preprint, 2026",
       "selected": 1,
-      "featured": 2,
+      "featured": 3,
       "award": "",
       "topic": "Preprint",
       "links": { "pdf": "https://arxiv.org/abs/2611.32812v1" }
@@ -15,7 +15,7 @@
       "authors": ["Yue Wang"],
        "venue": "Preprint, 2026",
       "selected": 1,
-      "featured": 3,
+      "featured": 4,
       "award": "",
       "topic": "Preprint",
       "links": { "pdf": "https://arxiv.org/abs/2611.05562" }
@@ -25,6 +25,7 @@
       "authors": ["Ximing Sun", "Yue Wang"],
        "venue": "International Conference on Learning Representations (ICLR), 2027",
       "selected": 1,
+      "featured": 2,
       "award": "",
       "topic": "Conference",
       "links": { "pdf": "https://openreview.net/forum?id=ZsGi3Zx9Xn" }
@@ -43,7 +44,7 @@
       "authors": ["Shihab Ahmed", "Debamita Ghosh", "David Tang", "Yudan Wang", "Alvaro Velasquez", "Yue Wang"],
        "venue": "Conference on Neural Information Processing Systems (NeurIPS), 2026",
       "selected": 1,
-      "featured": 4,
+      "featured": 5,
       "award": "",
       "topic": "Conference",
       "links": { "pdf": "https://arxiv.org/abs/2610.00715" }
@@ -97,7 +98,6 @@
       "authors": ["Ningkang Chang", "Chenyu Xu", "Ziying Jia", "Yue Wang", "Sihong He"],
       "venue": "Conference on Uncertainty in Artificial Intelligence (UAI), 2026",
       "selected": 1,
-      "featured": 5,
       "award": "",
       "topic": "Conference",
       "links": { "pdf": "https://proceedings.mlr.press/v337/chang26a.html" }
