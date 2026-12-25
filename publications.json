@@ -1,418 +1,701 @@
 {
   "publications": [
-    
-         {
+    {
       "title": "Breaking the Joint Action Space Dependence in Distributionally Robust Multi-Agent Reinforcement Learning",
-      "authors": ["Yue Wang"],
-       "venue": "Preprint, 2026",
+      "authors": [
+        "Yue Wang"
+      ],
+      "venue": "Preprint, 2026",
       "selected": 1,
-      "featured": 3,
       "award": "",
       "topic": "Preprint",
-      "links": { "pdf": "https://arxiv.org/abs/2611.32812v1" }
-    }, {
+      "links": {
+        "pdf": "https://arxiv.org/abs/2611.32812v1"
+      }
+    },
+    {
       "title": "Near-Minimax Sample Complexity for Multi-Objective Reinforcement Learning under Generative Models",
-      "authors": ["Yue Wang"],
-       "venue": "Preprint, 2026",
+      "authors": [
+        "Yue Wang"
+      ],
+      "venue": "Preprint, 2026",
       "selected": 1,
-      "featured": 4,
       "award": "",
       "topic": "Preprint",
-      "links": { "pdf": "https://arxiv.org/abs/2611.05562" }
-    }, 
+      "links": {
+        "pdf": "https://arxiv.org/abs/2611.05562"
+      }
+    },
     {
       "title": "Span-Based Analysis of Distributionally Robust Average-Reward Markov Games",
-      "authors": ["Ximing Sun", "Yue Wang"],
-       "venue": "International Conference on Learning Representations (ICLR), 2027",
+      "authors": [
+        "Ximing Sun",
+        "Yue Wang"
+      ],
+      "venue": "International Conference on Learning Representations (ICLR), 2027",
       "selected": 1,
-      "featured": 2,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://openreview.net/forum?id=ZsGi3Zx9Xn" }
+      "links": {
+        "pdf": "https://openreview.net/forum?id=ZsGi3Zx9Xn"
+      }
     },
     {
       "title": "Vector Bellman Theory for Multichain Robust Average-Reward Markov Decision Processes",
-      "authors": ["Yue Wang", "George Atia"],
-       "venue": "International Conference on Learning Representations (ICLR), 2027",
+      "authors": [
+        "Yue Wang",
+        "George Atia"
+      ],
+      "venue": "International Conference on Learning Representations (ICLR), 2027",
       "selected": 1,
-      "featured": 1,
       "award": "",
       "topic": "Conference",
-      "links": {"pdf": "https://openreview.net/forum?id=wtioNroBNW", "arxiv": "https://arxiv.org/abs/2609.28792v2"}
-    },{
+      "links": {
+        "pdf": "https://openreview.net/forum?id=wtioNroBNW",
+        "arxiv": "https://arxiv.org/abs/2609.28792v2"
+      }
+    },
+    {
       "title": "Robust Nash Alignment under Preference Uncertainty",
-      "authors": ["Shihab Ahmed", "Debamita Ghosh", "David Tang", "Yudan Wang", "Alvaro Velasquez", "Yue Wang"],
-       "venue": "Conference on Neural Information Processing Systems (NeurIPS), 2026",
+      "authors": [
+        "Shihab Ahmed",
+        "Debamita Ghosh",
+        "David Tang",
+        "Yudan Wang",
+        "Alvaro Velasquez",
+        "Yue Wang"
+      ],
+      "venue": "Conference on Neural Information Processing Systems (NeurIPS), 2026",
       "selected": 1,
-      "featured": 5,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://arxiv.org/abs/2610.00715" }
+      "links": {
+        "pdf": "https://arxiv.org/abs/2610.00715"
+      }
     },
     {
       "title": "Online Security Learning in Cooperative Multi-Agent Systems under Hidden Byzantine Attacks",
-      "authors": ["Ximing Sun", "Yue Wang"],
-       "venue": "Preprint, 2026",
-      "selected": 1,
+      "authors": [
+        "Ximing Sun",
+        "Yue Wang"
+      ],
+      "venue": "Preprint, 2026",
+      "selected": 0,
       "award": "",
       "topic": "Preprint",
-      "links": { "pdf": "https://arxiv.org/abs/2608.06520" }
-    },{
+      "links": {
+        "pdf": "https://arxiv.org/abs/2608.06520"
+      }
+    },
+    {
       "title": "Online Learning in Stackelberg Security Games with Adaptive Attacker Sequences and Time-Varying Attack Intensities",
-      "authors": ["Guanda Chen", "Shiheng Zhang", "Yue Wang", "Yiding Ji"],
-       "venue": "Preprint, 2026",
-      "selected": 1,
+      "authors": [
+        "Guanda Chen",
+        "Shiheng Zhang",
+        "Yue Wang",
+        "Yiding Ji"
+      ],
+      "venue": "Preprint, 2026",
+      "selected": 0,
       "award": "",
       "topic": "Preprint",
-      "links": { "pdf": "https://arxiv.org/abs/2608.01703" }
+      "links": {
+        "pdf": "https://arxiv.org/abs/2608.01703"
+      }
     },
     {
       "title": "Fully Decentralized Cooperative Multi-Agent Reinforcement Learning Under Model Uncertainty",
-      "authors": ["Ximing Sun", "Sihong He", "Yue Wang"],
+      "authors": [
+        "Ximing Sun",
+        "Sihong He",
+        "Yue Wang"
+      ],
       "venue": "IEEE International Workshop on Machine Learning for Signal Processing (IEEE MLSP), 2026",
-      "selected": 1,
+      "selected": 0,
       "award": "oral",
       "topic": "Conference",
-      "links": {"doi": "https://doi.org/10.1109/MLSP68619.2026.11772584"}
+      "links": {
+        "doi": "https://doi.org/10.1109/MLSP68619.2026.11772584"
+      }
     },
     {
       "title": "Stationary Robust Mean-Field Games under Model Mismatches",
-      "authors": ["Yue Wang"],
+      "authors": [
+        "Yue Wang"
+      ],
       "venue": "Conference on Uncertainty in Artificial Intelligence (UAI), 2026",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://arxiv.org/abs/2606.22579" }
+      "links": {
+        "pdf": "https://arxiv.org/abs/2606.22579"
+      }
     },
     {
       "title": "Robust Transfer Learning With Side Information",
-      "authors": ["Akram Awad", "Shihab Ahmed", "Yue Wang", "George K. Atia"],
+      "authors": [
+        "Akram Awad",
+        "Shihab Ahmed",
+        "Yue Wang",
+        "George K. Atia"
+      ],
       "venue": "Conference on Uncertainty in Artificial Intelligence (UAI), 2026",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://arxiv.org/abs/2603.07921" }
+      "links": {
+        "pdf": "https://arxiv.org/abs/2603.07921"
+      }
     },
     {
       "title": "Robust Constrained Markov Games: Multi-Agent Decision-Making under Model Uncertainty and Constraints",
-      "authors": ["Ningkang Chang", "Chenyu Xu", "Ziying Jia", "Yue Wang", "Sihong He"],
+      "authors": [
+        "Ningkang Chang",
+        "Chenyu Xu",
+        "Ziying Jia",
+        "Yue Wang",
+        "Sihong He"
+      ],
       "venue": "Conference on Uncertainty in Artificial Intelligence (UAI), 2026",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://proceedings.mlr.press/v337/chang26a.html" }
+      "links": {
+        "pdf": "https://proceedings.mlr.press/v337/chang26a.html"
+      }
     },
     {
       "title": "Scaling Online Distributionally Robust Reinforcement Learning: Sample-Efficient Guarantees with General Function Approximation",
-      "authors": ["Debamita Ghosh", "George K. Atia", "Yue Wang"],
+      "authors": [
+        "Debamita Ghosh",
+        "George K. Atia",
+        "Yue Wang"
+      ],
       "venue": "International Conference on Machine Learning (ICML), 2026",
       "selected": 1,
-      "featured": 6,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://arxiv.org/abs/2512.18957" }
+      "links": {
+        "pdf": "https://arxiv.org/abs/2512.18957"
+      }
     },
     {
       "title": "Distributionally Robust Markov Games with Average Reward",
-      "authors": ["Zachary Roch", "Yue Wang"],
+      "authors": [
+        "Zachary Roch",
+        "Yue Wang"
+      ],
       "venue": "International Conference on Machine Learning (ICML), 2026",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://arxiv.org/abs/2508.03136" }
+      "links": {
+        "pdf": "https://arxiv.org/abs/2508.03136"
+      }
     },
     {
       "title": "Model-Free Robust Average-Reward Reinforcement Learning with Sample Complexity Analysis",
-      "authors": ["Z. Roch", "G. Atia", "Y. Wang"],
+      "authors": [
+        "Z. Roch",
+        "G. Atia",
+        "Y. Wang"
+      ],
       "venue": "International Conference on Machine Learning (ICML), 2026",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://openreview.net/forum?id=GMIHHrJ6Wp" }
+      "links": {
+        "pdf": "https://openreview.net/forum?id=GMIHHrJ6Wp"
+      }
     },
     {
       "title": "Beyond Buffer Limits: Energy-Based Data Reassembly for Continual Learning",
-      "authors": ["Zhenyi Wang", "Yixuan Sun", "Yue Wang", "Zhong Chen", "Heng Huang"],
+      "authors": [
+        "Zhenyi Wang",
+        "Yixuan Sun",
+        "Yue Wang",
+        "Zhong Chen",
+        "Heng Huang"
+      ],
       "venue": "International Conference on Machine Learning (ICML), 2026",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": {"paper": "https://proceedings.mlr.press/v306/wang26hc.html"}
+      "links": {
+        "paper": "https://proceedings.mlr.press/v306/wang26hc.html"
+      }
     },
     {
       "title": "Sample-Efficient Distributionally Robust Multi-Agent Reinforcement Learning via Online Interactions",
-      "authors": ["Zain Ulabedeen Farhat*", "Debamita Ghosh*", "George K. Atia", "Yue Wang"],
+      "authors": [
+        "Zain Ulabedeen Farhat*",
+        "Debamita Ghosh*",
+        "George K. Atia",
+        "Yue Wang"
+      ],
       "venue": "International Conference on Learning Representations (ICLR), 2026",
       "selected": 1,
-      "featured": 7,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://openreview.net/forum?id=hIBMCDOwMI" }
+      "links": {
+        "pdf": "https://openreview.net/forum?id=hIBMCDOwMI"
+      }
     },
     {
       "title": "CADENT: Gated Hybrid Distillation for Sample-Efficient Transfer in Reinforcement Learning",
-      "authors": ["M. Alinejad", "Y. Wang", "G. Atia"],
+      "authors": [
+        "M. Alinejad",
+        "Y. Wang",
+        "G. Atia"
+      ],
       "venue": "International Conference on Artificial Intelligence and Statistics (AISTATS), 2026",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://arxiv.org/abs/2602.02532" }
+      "links": {
+        "pdf": "https://arxiv.org/abs/2602.02532"
+      }
     },
     {
       "title": "Dynamic Automaton Refinement and Planning for Non-Markovian RL",
-      "authors": ["M. Alinejad", "Y. Wang", "G. Atia"],
+      "authors": [
+        "M. Alinejad",
+        "Y. Wang",
+        "G. Atia"
+      ],
       "venue": "International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2026",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11461556" }
+      "links": {
+        "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11461556"
+      }
     },
     {
       "title": "ORVIT: Near-Optimal Online Distributionally Robust Reinforcement Learning",
-      "authors": ["Debamita Ghosh", "George K. Atia", "Yue Wang"],
+      "authors": [
+        "Debamita Ghosh",
+        "George K. Atia",
+        "Yue Wang"
+      ],
       "venue": "AAAI Conference on Artificial Intelligence (AAAI), 2026",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://arxiv.org/abs/2508.03768" }
+      "links": {
+        "pdf": "https://arxiv.org/abs/2508.03768"
+      }
     },
     {
       "title": "Stabilizing Policy Gradient Methods via Reward Profiling",
-      "authors": ["Shihab Ahmed", "El houcine Bergou", "Aritra Dutta", "Yue Wang"],
+      "authors": [
+        "Shihab Ahmed",
+        "El houcine Bergou",
+        "Aritra Dutta",
+        "Yue Wang"
+      ],
       "venue": "AAAI Conference on Artificial Intelligence (AAAI), 2026",
-      "selected": 1,
+      "selected": 0,
       "award": "Oral Presentation",
       "topic": "Conference",
-      "links": { "pdf": "https://arxiv.org/abs/2511.16629" }
+      "links": {
+        "pdf": "https://arxiv.org/abs/2511.16629"
+      }
     },
     {
       "title": "A Reduction Framework for Distributionally Robust Reinforcement Learning under Average Reward",
-      "authors": ["Z. Roch", "G. Atia", "Y. Wang"],
+      "authors": [
+        "Z. Roch",
+        "G. Atia",
+        "Y. Wang"
+      ],
       "venue": "International Conference on Machine Learning (ICML), 2025",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://openreview.net/pdf?id=B5p7bjTI8v" }
+      "links": {
+        "pdf": "https://openreview.net/pdf?id=B5p7bjTI8v"
+      }
     },
     {
       "title": "Pessimism Principle Can Be Effective: Towards a Framework for Zero-Shot Transfer Reinforcement Learning",
-      "authors": ["C. Zhang", "Z, Jia", "G. Atia", "S. He", "Y. Wang"],
+      "authors": [
+        "C. Zhang",
+        "Z, Jia",
+        "G. Atia",
+        "S. He",
+        "Y. Wang"
+      ],
       "venue": "International Conference on Machine Learning (ICML), 2025",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://arxiv.org/abs/2505.18447" }
+      "links": {
+        "pdf": "https://arxiv.org/abs/2505.18447"
+      }
     },
     {
       "title": "Model-Free Offline Reinforcement Learning with Enhanced Robustness",
-      "authors": ["C. Zhang", "Z. Farhat", "G. Atia", "Y. Wang"],
+      "authors": [
+        "C. Zhang",
+        "Z. Farhat",
+        "G. Atia",
+        "Y. Wang"
+      ],
       "venue": "International Conference on Learning Representations (ICLR), 2025",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://openreview.net/pdf?id=QyVLJ7EnAC" }
+      "links": {
+        "pdf": "https://openreview.net/pdf?id=QyVLJ7EnAC"
+      }
     },
     {
       "title": "A Unified Principle of Pessimism for Offline Reinforcement Learning under Model Mismatch",
-      "authors": ["Y. Wang", "Z. Sun", "S. Zou"],
+      "authors": [
+        "Y. Wang",
+        "Z. Sun",
+        "S. Zou"
+      ],
       "venue": "Conference on Neural Information Processing Systems (NeurIPS), 2024",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://openreview.net/pdf?id=cBY66CKEbq" }
+      "links": {
+        "pdf": "https://openreview.net/pdf?id=cBY66CKEbq"
+      }
     },
     {
       "title": "Non-Asymptotic Analysis for Single-Loop (Natural) Actor-Critic With Compatible Function Approximation",
       "me": 1,
-      "authors": ["Y. Wang", "Y. Wang", "Y. Zhou", "S. Zou"],
+      "authors": [
+        "Y. Wang",
+        "Y. Wang",
+        "Y. Zhou",
+        "S. Zou"
+      ],
       "venue": "International Conference on Machine Learning (ICML), 2024",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://arxiv.org/pdf/2406.01762" }
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2406.01762"
+      }
     },
     {
       "title": "Robust Average-Reward Markov Decision Processes",
-      "authors": ["Y. Wang", "A. Velasquez", "G. Atia", "A. Prater-Bennette", "S. Zou"],
+      "authors": [
+        "Y. Wang",
+        "A. Velasquez",
+        "G. Atia",
+        "A. Prater-Bennette",
+        "S. Zou"
+      ],
       "venue": "AAAI Conference on Artificial Intelligence (AAAI), 2023",
       "selected": 1,
-      "featured": 8,
       "award": "Distinguished Paper Award",
       "topic": "Conference",
-      "links": { "pdf": "https://arxiv.org/pdf/2301.00858.pdf" }
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2301.00858.pdf"
+      }
     },
     {
       "title": "Achieving the Asymptotically Minimax Optimal Sample Complexity of Offline Reinforcement Learning: A DRO-Based Approach",
-      "authors": ["Y. Wang", "J. Xiong", "S. Zou"],
+      "authors": [
+        "Y. Wang",
+        "J. Xiong",
+        "S. Zou"
+      ],
       "venue": "Transactions on Machine Learning Research (TMLR), 2024",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Journal",
-      "links": { "pdf": "https://openreview.net/forum?id=Y7FbGcjOuD" }
+      "links": {
+        "pdf": "https://openreview.net/forum?id=Y7FbGcjOuD"
+      }
     },
     {
       "title": "Provably Efficient Offline Reinforcement Learning with Trajectory-Wise Reward",
-      "authors": ["T. Xu", "Y. Wang", "S. Zou", "Y. Liang"],
+      "authors": [
+        "T. Xu",
+        "Y. Wang",
+        "S. Zou",
+        "Y. Liang"
+      ],
       "venue": "IEEE Transactions on Information Theory, 2024",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Journal",
-      "links": { "pdf": "https://ieeexplore.ieee.org/document/10596317" }
+      "links": {
+        "pdf": "https://ieeexplore.ieee.org/document/10596317"
+      }
     },
     {
       "title": "Finite-Time Error Bounds for Greedy-GQ",
-      "authors": ["Y. Wang", "Y. Zhou", "S. Zou"],
+      "authors": [
+        "Y. Wang",
+        "Y. Zhou",
+        "S. Zou"
+      ],
       "venue": "Machine Learning, Springer, 2024",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Journal",
-      "links": { "pdf": "https://arxiv.org/pdf/2209.02555.pdf" }
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2209.02555.pdf"
+      }
     },
     {
       "title": "Robust Average-Reward Reinforcement Learning",
-      "authors": ["Y. Wang", "A. Velasquez", "G. Atia", "A. Prater-Bennette", "S. Zou"],
+      "authors": [
+        "Y. Wang",
+        "A. Velasquez",
+        "G. Atia",
+        "A. Prater-Bennette",
+        "S. Zou"
+      ],
       "venue": "Journal of Artificial Intelligence Research (JAIR), 2024",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Journal",
-      "links": {"doi": "https://doi.org/10.1613/jair.1.15451"}
+      "links": {
+        "doi": "https://doi.org/10.1613/jair.1.15451"
+      }
     },
     {
       "title": "RLAF: Reinforcement Learning from Automaton Feedback",
-      "authors": ["Mahyar Alinejad", "Alvaro Velasquez", "Yue Wang", "George Atia"],
+      "authors": [
+        "Mahyar Alinejad",
+        "Alvaro Velasquez",
+        "Yue Wang",
+        "George Atia"
+      ],
       "venue": "Preprint, 2025",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Preprint",
-      "links": { "pdf": "https://arxiv.org/abs/2510.15728" }
+      "links": {
+        "pdf": "https://arxiv.org/abs/2510.15728"
+      }
     },
     {
       "title": "Game-Theoretic Understandings of Multi-Agent Systems with Multiple Objectives",
-      "authors": ["Zixin Lin", "Qianyi Tan", "Sihong He", "Yue Wang"],
+      "authors": [
+        "Zixin Lin",
+        "Qianyi Tan",
+        "Sihong He",
+        "Yue Wang"
+      ],
       "venue": "International Conference on Autonomous Agents and Multiagent Systems (AAMAS), 2027 (Findings)",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "#" }
+      "links": {
+        "pdf": "#"
+      }
     },
     {
       "title": "Policy Gradient for Competitive Markov Games with Model Uncertainty",
-      "authors": ["Sooraj Sathish", "Yue Wang"],
+      "authors": [
+        "Sooraj Sathish",
+        "Yue Wang"
+      ],
       "venue": "International Conference on Autonomous Agents and Multiagent Systems (AAMAS), 2027 (Findings)",
-      "selected": 1,
+      "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "#" }
+      "links": {
+        "pdf": "#"
+      }
     },
     {
       "title": "Robust Direct Preference Optimization for Offline Learning",
-      "authors": ["Shihab Ahmed", "Zhenyi Wang", "Yue Wang"],
+      "authors": [
+        "Shihab Ahmed",
+        "Zhenyi Wang",
+        "Yue Wang"
+      ],
       "venue": "International Conference on Autonomous Agents and Multiagent Systems (AAMAS), 2026 (Extended Abstract)",
       "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://dl.acm.org/doi/abs/10.65109/UTXZ7394" }
+      "links": {
+        "pdf": "https://dl.acm.org/doi/abs/10.65109/UTXZ7394"
+      }
     },
     {
       "title": "Bidirectional End-to-End Framework for Transfer from Abstract Models in Non-Markovian Reinforcement Learning",
-      "authors": ["M. Alinejad", "P. Nwaorgu", "C. Enyioha", "Y. Wang", "A. Velasquez", "G. Atia"],
+      "authors": [
+        "M. Alinejad",
+        "P. Nwaorgu",
+        "C. Enyioha",
+        "Y. Wang",
+        "A. Velasquez",
+        "G. Atia"
+      ],
       "venue": "International Conference on Neuro-symbolic Systems (NeuS), 2025",
       "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://neus-2025.github.io/files/papers/paper_84.pdf" }
+      "links": {
+        "pdf": "https://neus-2025.github.io/files/papers/paper_84.pdf"
+      }
     },
     {
       "title": "Hybrid Offline Passive Grammatical Inference and Online Planning for Non-Markovian Tasks",
-      "authors": ["M. Alinejad", "A. Velasquez", "Y. Wang", "G. Atia"],
+      "authors": [
+        "M. Alinejad",
+        "A. Velasquez",
+        "Y. Wang",
+        "G. Atia"
+      ],
       "venue": "International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2025",
       "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://ieeexplore.ieee.org/abstract/document/10889467" }
+      "links": {
+        "pdf": "https://ieeexplore.ieee.org/abstract/document/10889467"
+      }
     },
     {
       "title": "Model-Free Robust Reinforcement Learning with Sample Complexity Analysis",
       "me": 2,
-      "authors": ["Y. Wang", "S. Zou", "Y. Wang"],
+      "authors": [
+        "Y. Wang",
+        "S. Zou",
+        "Y. Wang"
+      ],
       "venue": "Conference on Uncertainty in Artificial Intelligence (UAI), 2024",
       "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://arxiv.org/pdf/2406.17096" }
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2406.17096"
+      }
     },
     {
       "title": "Model-Free Robust Average-Reward Reinforcement Learning",
-      "authors": ["Y. Wang", "A. Velasquez", "G. Atia", "A. Prater-Bennette", "S. Zou"],
+      "authors": [
+        "Y. Wang",
+        "A. Velasquez",
+        "G. Atia",
+        "A. Prater-Bennette",
+        "S. Zou"
+      ],
       "venue": "International Conference on Machine Learning (ICML), 2023",
       "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://arxiv.org/pdf/2305.10504.pdf" }
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2305.10504.pdf"
+      }
     },
     {
       "title": "A Robust and Constrained Multi-Agent Reinforcement Learning Method for Electric Vehicle AMoD Systems",
-      "authors": ["S. He", "Y. Wang", "S. Han", "S. Zou", "F. Miao"],
+      "authors": [
+        "S. He",
+        "Y. Wang",
+        "S. Han",
+        "S. Zou",
+        "F. Miao"
+      ],
       "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2023",
       "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://arxiv.org/pdf/2209.08230.pdf" }
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2209.08230.pdf"
+      }
     },
     {
       "title": "Data-Driven Robust Multi-Agent Reinforcement Learning",
       "me": 1,
-      "authors": ["Y. Wang", "Y. Wang", "Y. Zhou", "A. Velasquez", "S. Zou"],
+      "authors": [
+        "Y. Wang",
+        "Y. Wang",
+        "Y. Zhou",
+        "A. Velasquez",
+        "S. Zou"
+      ],
       "venue": "IEEE International Workshop on MACHINE LEARNING FOR SIGNAL PROCESSING (MLSP), 2022",
       "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://ieeexplore.ieee.org/document/9943500" }
+      "links": {
+        "pdf": "https://ieeexplore.ieee.org/document/9943500"
+      }
     },
     {
       "title": "Policy Gradient Method for Robust Reinforcement Learning",
-      "authors": ["Y. Wang", "S. Zou"],
+      "authors": [
+        "Y. Wang",
+        "S. Zou"
+      ],
       "venue": "International Conference on Machine Learning (ICML), 2022",
       "selected": 0,
       "award": "Spotlight",
       "topic": "Conference",
-      "links": { "pdf": "https://proceedings.mlr.press/v162/wang22at/wang22at.pdf" }
+      "links": {
+        "pdf": "https://proceedings.mlr.press/v162/wang22at/wang22at.pdf"
+      }
     },
     {
       "title": "Online Robust Reinforcement Learning with Model Uncertainty",
-      "authors": ["Y. Wang", "S. Zou"],
+      "authors": [
+        "Y. Wang",
+        "S. Zou"
+      ],
       "venue": "Conference on Neural Information Processing Systems (NeurIPS), 2021",
       "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://proceedings.neurips.cc/paper/2021/file/3a4496776767aaa99f9804d0905fe584-Paper.pdf" }
+      "links": {
+        "pdf": "https://proceedings.neurips.cc/paper/2021/file/3a4496776767aaa99f9804d0905fe584-Paper.pdf"
+      }
     },
     {
       "title": "Non-Asymptotic Analysis for Two Time-scale TDC with General Smooth Function Approximation",
-      "authors": ["Y. Wang", "Y. Zhou", "S. Zou"],
+      "authors": [
+        "Y. Wang",
+        "Y. Zhou",
+        "S. Zou"
+      ],
       "venue": "Conference on Neural Information Processing Systems (NeurIPS), 2021",
       "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "https://proceedings.neurips.cc/paper/2021/file/50e207ab6946b5d78b377ae0144b9e07-Paper.pdf" }
+      "links": {
+        "pdf": "https://proceedings.neurips.cc/paper/2021/file/50e207ab6946b5d78b377ae0144b9e07-Paper.pdf"
+      }
     },
     {
       "title": "Finite-sample Analysis of Greedy-GQ with Linear Function Approximation under Markovian Noise",
-      "authors": ["Y. Wang", "S. Zou"],
+      "authors": [
+        "Y. Wang",
+        "S. Zou"
+      ],
       "venue": "Conference on Uncertainty in Artificial Intelligence (UAI), 2020",
       "selected": 0,
       "award": "",
       "topic": "Conference",
-      "links": { "pdf": "http://proceedings.mlr.press/v124/wang20a.html" }
+      "links": {
+        "pdf": "http://proceedings.mlr.press/v124/wang20a.html"
+      }
     },
     {
       "title": "Robust Constrained Reinforcement Learning",
-      "authors": ["Y. Wang", "F. Miao", "S. Zou"],
+      "authors": [
+        "Y. Wang",
+        "F. Miao",
+        "S. Zou"
+      ],
       "venue": "Preprint, 2022",
       "selected": 0,
       "award": "",
       "topic": "Preprint",
-      "links": { "pdf": "https://arxiv.org/pdf/2209.06866" }
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2209.06866"
+      }
     }
   ]
 }

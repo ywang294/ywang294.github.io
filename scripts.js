@@ -1,5 +1,5 @@
-// Both pages read the same publication metadata. Set "featured" to a positive
-// rank in publications.json to choose and order the home-page shortlist.
+// Both pages read the same publication metadata. Set "selected" to 1 to show
+// a paper on the home page, or 0 to hide it. The list is sorted by year.
 (function () {
   "use strict";
 
@@ -97,8 +97,8 @@
 
   function renderFeatured(pubs, container) {
     const status = document.getElementById("featured-status");
-    const selected = pubs.filter(pub => Number(pub.featured) > 0)
-      .sort((a, b) => Number(a.featured) - Number(b.featured)).slice(0, 8);
+    const selected = pubs.filter(pub => Number(pub.selected) === 1)
+      .sort((a, b) => yearOf(b) - yearOf(a));
     container.replaceChildren(...selected.map(pub => createPublication(pub, true)));
     container.setAttribute("aria-busy", "false");
     if (selected.length) {
